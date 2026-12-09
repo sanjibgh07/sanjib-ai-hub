@@ -1,6 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { hashPassword, newSalt } from "@/lib/password";
+import { hashPassword } from "@/lib/password";
 
 export type Settings = {
   language: "en" | "hi";
@@ -97,6 +97,13 @@ export type Db = {
   sessions: Session[];
 };
 
+/** Fixed IDs so every Vercel instance seeds the same demo identity. */
+export const DEMO_USER_ID = "00000000-0000-4000-8000-000000000001";
+export const DEMO_PROFILE_ID = "00000000-0000-4000-8000-000000000002";
+export const DEMO_LEDGER_ID = "00000000-0000-4000-8000-000000000003";
+/** Fixed salt so demo password hash is identical on every cold start. */
+const DEMO_SALT = "vedic-samay-demo-salt-v1";
+
 /**
  * On Vercel / AWS Lambda the deployment filesystem is read-only except /tmp.
  * Locally we keep the original data/store path so the project stays offline-first.
@@ -117,40 +124,55 @@ const FILE = join(DIR, "db.json");
 
 const emptyDb: Db = { users: [], profiles: [], charts: [], history: [], ledger: [], notes: [], sessions: [] };
 
-function seed(db: Db): Db {
-  if (db.users.length) return db;
-  const salt = newSalt();
+function ensureDemoUser(db: Db): Db {
+  const existing = db.users.find((u) => u.email.toLowerCase() === "demo@vedic.local");
+  if (existing) {
+    // Normalize to fixed IDs if an older random seed exists on this instance.
+    if (existing.id !== DEMO_USER_ID) {
+      const oldId = existing.id;
+      existing.id = DEMO_USER_ID;
+      for (const p of db.profiles) if (p.userId === oldId) p.userId = DEMO_USER_ID;
+      for (const c of db.charts) if (c.userId === oldId) c.userId = DEMO_USER_ID;
+      for (const h of db.history) if (h.userId === oldId) h.userId = DEMO_USER_ID;
+      for (const l of db.ledger) if (l.userId === oldId) l.userId = DEMO_USER_ID;
+      for (const n of db.notes) if (n.userId === oldId) n.userId = DEMO_USER_ID;
+    }
+    return db;
+  }
+
   const user: User = {
-    id: crypto.randomUUID(),
+    id: DEMO_USER_ID,
     email: "demo@vedic.local",
     name: "Demo Seeker",
-    salt,
-    passwordHash: hashPassword("demo1234", salt),
+    salt: DEMO_SALT,
+    passwordHash: hashPassword("demo1234", DEMO_SALT),
     role: "seeker",
-    createdAt: new Date().toISOString(),
+    createdAt: "2026-01-01T00:00:00.000Z",
     settings: { ...defaultSettings },
   };
   const profile: Profile = {
-    id: crypto.randomUUID(),
-    userId: user.id,
+    id: DEMO_PROFILE_ID,
+    userId: DEMO_USER_ID,
     name: "Demo Chart",
     dateOfBirth: "1980-10-02",
     timeOfBirth: "14:40:00",
     place: { name: "Mumbai, India", latitude: 19.0959, longitude: 72.8403, timeZone: "Asia/Kolkata" },
     gender: "other",
     isDefault: true,
-    createdAt: new Date().toISOString(),
+    createdAt: "2026-01-01T00:00:00.000Z",
   };
   db.users.push(user);
   db.profiles.push(profile);
-  db.ledger.push({
-    id: crypto.randomUUID(),
-    userId: user.id,
-    type: "grant",
-    units: 100000,
-    reason: "Unlimited practice credits",
-    createdAt: new Date().toISOString(),
-  });
+  if (!db.ledger.some((e) => e.userId === DEMO_USER_ID)) {
+    db.ledger.push({
+      id: DEMO_LEDGER_ID,
+      userId: DEMO_USER_ID,
+      type: "grant",
+      units: 100000,
+      reason: "Unlimited practice credits",
+      createdAt: "2026-01-01T00:00:00.000Z",
+    });
+  }
   return db;
 }
 
@@ -158,7 +180,7 @@ export function readDb(): Db {
   if (!existsSync(DIR)) mkdirSync(DIR, { recursive: true });
   let db: Db;
   if (!existsSync(FILE)) {
-    db = seed(structuredClone(emptyDb));
+    db = ensureDemoUser(structuredClone(emptyDb));
     writeFileSync(FILE, JSON.stringify(db, null, 2), "utf8");
     return db;
   }
@@ -170,8 +192,7 @@ export function readDb(): Db {
   for (const key of Object.keys(emptyDb) as (keyof Db)[]) {
     if (!Array.isArray(db[key])) (db as unknown as Record<string, unknown>)[key] = [];
   }
-  const seeded = seed(db);
-  return seeded;
+  return ensureDemoUser(db);
 }
 
 export function saveDb(db: Db): void {
