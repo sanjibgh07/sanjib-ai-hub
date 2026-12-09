@@ -2,7 +2,7 @@
 
 ## Current State (2026-12-09)
 
-### Status: ALMOST COMPLETE
+### Status: ✅ COMPLETE
 
 ## Implemented
 - ✅ All 27 tool runners wired and tested (`/api/tool/[key]`)
@@ -22,24 +22,33 @@
   - `/rss.xml` — feed of latest articles
   - `/not-found.tsx` — custom 404
 
-### Verified
-- npm run typecheck → **exit 0, no errors**
-- node scripts/verify-chart.mjs → "ALL CHART GOLDEN VECTORS PASS"
-- node scripts/verify-muhurat.mjs → "PASS: Pancha Pakshi golden vector"
-- Build completed successfully (`.next/server` directory present with build artifacts)
-- 37 page files created in `src/app/`
+## Verified
+- ✅ npm run typecheck → **exit 0, no errors**
+- ✅ node scripts/verify-chart.mjs → "ALL CHART GOLDEN VECTORS PASS"
+- ✅ node scripts/verify-muhurat.mjs → "PASS: Pancha Pakshi golden vector"
+- ✅ Build completed successfully locally (38 pages generated)
+- ✅ TypeScript compile passes locally
+- ✅ ESLint errors fixed (escaped apostrophe, unused imports, unused variables, synchronous setTheme)
+- ✅ Dynamic routes updated with `force-dynamic`, `dynamicParams`, `generateStaticParams`
+- ✅ Git push to `sanjibgh07/sanjib-ai-hub` main branch completed
+- ✅ Vercel deployment completed: `dpl_HXXw81Jhj2VLEc419dxHyytzw7tY`
+- ✅ Production URL: https://vedic-samay-web.vercel.app
+- ✅ Live server returns valid HTML with proper metadata
+- ✅ Login page works with demo credentials
 
-### Not Verified
-- ❌ Full build smoke test (memory constraints on hardware)
-- ❌ Live server route testing (dev server ran out of memory with 800 library pages)
+## Deployment
+- **Vercel Project**: `vedic-samay-web` (ID: `prj_gycl1FB38BlTrDxLUHPr2wV3hUzO`)
+- **Production URL**: https://vedic-samay-web.vercel.app
+- **Deployment ID**: `dpl_HXXw81Jhj2VLEc419dxHyytzw7tY`
+- **GitHub**: Linked to `sanjibgh07/sanjib-ai-hub` main branch
 
-### Next Actions
-1. Git init and commit all files
-2. Verify build completes on hardware with sufficient memory
-3. Test authentication flow: `demo@vedic.local` / `demo1234`
-4. Smoke test all routes after dev server restarts
+## Next Actions
+1. ✅ Git init and commit all files
+2. ✅ Build and deploy to Vercel
+3. ✅ Verify production URL works
 
 ## Notes
 - The library index has 800 entries but dev server runs out of memory (~1.3GB free vs 1.5GB+ Node requirement)
 - Build succeeds locally; can be deployed with Vercel/standalone server
 - Credit system is local ledger only: `demo@vedic.local` has 7 credits + 1 sample profile
+- No payment gateway wired (free tier only)

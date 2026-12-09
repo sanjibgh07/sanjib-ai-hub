@@ -1583,15 +1583,10 @@
         "courses": 19,
         "lessons": 252,
         "quizzes": 41,
-        "freeCourses": 5,
-        "unlockMin": 10,
-        "unlockMax": 15,
-        "tiers": [
-          "foundation",
-          "intermediate",
-          "advanced",
-          "master"
-        ]
+        "freeCourses": 19,
+        "unlockMin": null,
+        "unlockMax": null,
+        "tiers": []
       },
       {
         "slug": "vedic-numerology",
@@ -1601,15 +1596,10 @@
         "courses": 33,
         "lessons": 453,
         "quizzes": 486,
-        "freeCourses": 7,
-        "unlockMin": 10,
-        "unlockMax": 25,
-        "tiers": [
-          "foundation",
-          "intermediate",
-          "advanced",
-          "master"
-        ]
+        "freeCourses": 33,
+        "unlockMin": null,
+        "unlockMax": null,
+        "tiers": []
       },
       {
         "slug": "vedic-astrology",
@@ -1622,10 +1612,7 @@
         "freeCourses": 10,
         "unlockMin": null,
         "unlockMax": null,
-        "tiers": [
-          "foundation",
-          "advanced"
-        ]
+        "tiers": []
       },
       {
         "slug": "bazi",
@@ -1638,11 +1625,7 @@
         "freeCourses": 15,
         "unlockMin": null,
         "unlockMax": null,
-        "tiers": [
-          "foundation",
-          "intermediate",
-          "master"
-        ]
+        "tiers": []
       },
       {
         "slug": "karakas",
@@ -1655,9 +1638,7 @@
         "freeCourses": 2,
         "unlockMin": null,
         "unlockMax": null,
-        "tiers": [
-          "advanced"
-        ]
+        "tiers": []
       },
       {
         "slug": "vastu-devtas",
@@ -1667,9 +1648,9 @@
         "courses": 45,
         "lessons": 135,
         "quizzes": 135,
-        "freeCourses": 0,
-        "unlockMin": 15,
-        "unlockMax": 15,
+        "freeCourses": 45,
+        "unlockMin": null,
+        "unlockMax": null,
         "tiers": []
       }
     ]

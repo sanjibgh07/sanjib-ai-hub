@@ -128,7 +128,7 @@ function seed(db: Db): Db {
   };
   db.users.push(user);
   db.profiles.push(profile);
-  db.ledger.push({ id: crypto.randomUUID(), userId: user.id, type: "grant", units: 7, reason: "Welcome credits", createdAt: new Date().toISOString() });
+  db.ledger.push({ id: crypto.randomUUID(), userId: user.id, type: "grant", units: 100000, reason: "Unlimited practice credits", createdAt: new Date().toISOString() });
   return db;
 }
 
