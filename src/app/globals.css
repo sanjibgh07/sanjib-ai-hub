@@ -1,0 +1,314 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --radius-lg: 0.9rem;
+  --radius-xl: 1.2rem;
+  --radius-2xl: 1.6rem;
+}
+
+:root {
+  --background: #faf6ec;
+  --surface: #fffdf6;
+  --card: #fffdf6;
+  --card-foreground: #2b2218;
+  --popover: #fffdf6;
+  --popover-foreground: #2b2218;
+  --foreground: #2b2218;
+  --ink: #2b2218;
+  --ink-soft: #6f6151;
+  --primary: #b98a2f;
+  --primary-foreground: #fffdf6;
+  --secondary: #f1e9d6;
+  --secondary-foreground: #2b2218;
+  --muted: #f1e9d6;
+  --muted-foreground: #7d6e5a;
+  --accent: #f6efdd;
+  --accent-foreground: #2b2218;
+  --destructive: #a8341f;
+  --border: #e4d9c2;
+  --input: #e4d9c2;
+  --ring: #c9a44c;
+  --gold: #b98a2f;
+  --gold-deep: #8a6417;
+  --line: #e4d9c2;
+}
+
+.dark {
+  --background: #0e1512;
+  --surface: #141d19;
+  --card: #141d19;
+  --card-foreground: #f4efe3;
+  --popover: #141d19;
+  --popover-foreground: #f4efe3;
+  --foreground: #f4efe3;
+  --ink: #f4efe3;
+  --ink-soft: #a9b2a9;
+  --primary: #d9a441;
+  --primary-foreground: #10170f;
+  --secondary: #1d2a24;
+  --secondary-foreground: #f4efe3;
+  --muted: #1d2a24;
+  --muted-foreground: #9aa79d;
+  --accent: #1b2620;
+  --accent-foreground: #f4efe3;
+  --destructive: #e0684f;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #d9a441;
+  --gold: #d9a441;
+  --gold-deep: #b8862b;
+  --line: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "kern", "liga";
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--gold) 30%, transparent);
+  }
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 1024px) {
+    .wrap {
+      padding-inline: 2rem;
+    }
+  }
+  .serif {
+    font-family: var(--font-serif);
+  }
+  .hairline {
+    border-top: 1px solid var(--line);
+  }
+  .eyebrow {
+    font-size: 0.6875rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    font-weight: 600;
+  }
+  .dark .eyebrow {
+    color: var(--gold);
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 1.1rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: color-mix(in oklab, var(--surface) 70%, transparent);
+    white-space: nowrap;
+  }
+  .chip-gold {
+    border-color: color-mix(in oklab, var(--gold) 55%, transparent);
+    color: var(--gold-deep);
+    background: color-mix(in oklab, var(--gold) 10%, transparent);
+  }
+  .dark .chip-gold {
+    color: var(--gold);
+  }
+  .btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--gold);
+    color: #171207;
+    border-radius: 999px;
+    padding: 0.65rem 1.25rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: filter 150ms ease;
+  }
+  .btn-gold:hover {
+    filter: brightness(1.06);
+  }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.6rem 1.15rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+    transition: background 150ms ease;
+  }
+  .btn-ghost:hover {
+    background: var(--muted);
+  }
+  .field {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--input);
+    border-radius: 0.7rem;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .field:focus {
+    outline: 2px solid color-mix(in oklab, var(--gold) 55%, transparent);
+    outline-offset: 1px;
+  }
+  .label {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 0.35rem;
+  }
+  .prose-v {
+    line-height: 1.75;
+    font-size: 1.0125rem;
+    color: var(--ink);
+  }
+  .prose-v h2 {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    line-height: 1.25;
+    margin: 2.2rem 0 0.75rem;
+    font-weight: 500;
+  }
+  .prose-v h3 {
+    font-family: var(--font-serif);
+    font-size: 1.22rem;
+    margin: 1.6rem 0 0.5rem;
+    font-weight: 500;
+  }
+  .prose-v p {
+    margin: 0 0 1rem;
+  }
+  .prose-v ul,
+  .prose-v ol {
+    margin: 0 0 1.1rem 1.25rem;
+    list-style: disc;
+  }
+  .prose-v ol {
+    list-style: decimal;
+  }
+  .prose-v li {
+    margin-bottom: 0.4rem;
+  }
+  .prose-v a {
+    color: var(--gold-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose-v blockquote {
+    border-left: 2px solid var(--gold);
+    padding-left: 1rem;
+    margin: 1.2rem 0;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+  .prose-v img {
+    max-width: 100%;
+    border-radius: 0.75rem;
+    margin: 1rem 0;
+  }
+  .prose-v table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.92rem;
+  }
+  .prose-v th,
+  .prose-v td {
+    border: 1px solid var(--line);
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+  }
+  .prose-v code {
+    background: var(--muted);
+    padding: 0.1rem 0.35rem;
+    border-radius: 0.3rem;
+    font-size: 0.86em;
+  }
+  .src-note {
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+    border-top: 1px dashed var(--line);
+    padding-top: 0.75rem;
+    margin-top: 1.5rem;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+  }
+  .data-table th {
+    text-align: left;
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid var(--line);
+    font-weight: 600;
+  }
+  .data-table td {
+    padding: 0.55rem 0.6rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .data-table tr:hover td {
+    background: color-mix(in oklab, var(--gold) 5%, transparent);
+  }
+}

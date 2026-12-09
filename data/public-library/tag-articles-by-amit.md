@@ -1,0 +1,33 @@
+---
+title: "Articles by Amit — all 25 entries"
+source: https://vedajyoti.org/tag/articles-by-amit/
+date: 
+---
+
+लेखन
+
+# Articles by Amit — every entry
+
+Spiritual & occult essays by Amit Sethi on numerology, astrology, fate, forgiveness, mortality & more — deep reflections on life, belief, and inner growth.
+
+25Entries2024–2026Published
+
+[View with pictures &rarr;](/articles-by-amit/)
+
+START HERE — CURATED, NOT RECENT
+
+[१Abhishaap - Shraap- Curse and Boons - The Basics (Updated)](/curse-and-boons-the-basics/)[२Will I Succeed in My Birthplace or Must I Go Far? The CILT Answer](/will-i-succeed-in-my-birthplace-or-must-i-go-far-the-cilt-answer/)[३Numerology and Emotional Predispositions: An Advanced Analysis](/numerology-and-emotional-predispositions-an-advanced-analysis/)
+
+## Articles by Amit
+
+25 entries
+
+[01 ![](/content/images/2025/10/litigationandoccult.png?w=200) Litigation and the Occult: How Astrology, Numerology, and Palmistry Reveal Hidden Truths2 MIN06 OCT 2025](/litigation-and-the-occult-how-astrology-numerology-and-palmistry-reveal-hidden-truths/)[02 ![](/content/images/2025/10/Astrology_and_Additions.png?w=200) The Planets That Feed Addiction: How Astrology Reveals the Karmic Triggers of Craving (Part - 1)3 MIN17 OCT 2025](/the-planets-that-feed-addiction-how-astrology-reveals-the-karmic-triggers-of-craving-part-1/)[03 ![](/content/images/2025/10/Plamistry_and_Additions.png?w=200) The Addict’s Hand: How Palmistry Reveals the Triggers of Excess and Escape (Addiction & Karma – Part 3)3 MIN19 OCT 2025](/the-addicts-hand-how-palmistry-reveals-the-triggers-of-excess-and-escape-addiction-karma-part-3/)[04 ![](/content/images/2025/10/All_and_Additions.png?w=200) Breaking the Pattern: Addiction as a Karmic Cycle Across Astrology, Numerology & Palmistry (Addiction & Karma – Part 4)3 MIN23 OCT 2025](/breaking-the-pattern-addiction-as-a-karmic-cycle-across-astrology-numerology-palmistry-addiction-karma-part-4/)[05 ![](/content/images/2025/02/God-Does-Not-Have-Netflix.png?w=200) God does not have Netflix2 MIN22 FEB 2025](/god-does-not-have-netflix/)[06 ![](/content/images/2025/03/The-Big-One_-Faith--Religion--and-Spirituality---Finding-the-Triple-Point.png?w=200) The Big One: Faith, Religion, and Spirituality - Finding the Triple Point3 MIN10 MAR 2025](/the-big-one-faith-religion-and-spirituality-finding-the-triple-point/)[07 ![](/content/images/2025/03/The-enigma-of-destiny--karma--and-luck.png?w=200) Destiny, Karma, or Luck: Navigating the Tapestry of Life2 MIN01 APR 2025](/destiny-karma-or-luck-navigating-the-tapestry-of-life/)[08 ![](/content/images/2025/09/thekarmaparadox.png?w=200) The Karma Paradox3 MIN01 OCT 2025](/the-karma-paradox/)[09 ![](/content/images/2025/11/House-and-Planet-Afflictions.png?w=200) 🜂 House and Planet Afflictions in Astrology: How the Cosmic Wounds Reveal Hidden Karma4 MIN30 NOV 2025](/house-and-planet-afflictions-in-astrology-how-the-cosmic-wounds-reveal-hidden-karma/)[10 ![](/content/images/2025/09/Marriage-Age.png?w=200) Marriage - Deciphering the Ideal Age for Tying the Knot by Vedic Astrology3 MIN04 SEP 2025](/marriage-deciphering-the-ideal-age-for-tying-the-knot-by-vedic-astrology/)[11 ![](/content/images/2026/04/Copilot_20260418_131310.png?w=200) Will I Succeed in My Birthplace or Must I Go Far? The CILT Answer16 MIN18 APR 2026](/will-i-succeed-in-my-birthplace-or-must-i-go-far-the-cilt-answer/)[12 ![](/content/images/2024/11/Curse-and-Boons---The-Basics.png?w=200) Abhishaap - Shraap- Curse and Boons - The Basics (Updated)4 MIN27 NOV 2024](/curse-and-boons-the-basics/)[13 ![](/content/images/2025/02/tranquility-and-acceptance-in-the-face-of-mortality.png?w=200) At the Edge of Existence: Reflections Born from Near-Death Encounters4 MIN21 FEB 2025](/at-the-edge-of-existence-reflections-born-from-near-death-encounters/)[14 ![](/content/images/2025/02/MahaKumbh.jpg?w=200) Mahakumbh : Descent from Ancient Wisdom to Showbiz Spectacle2 MIN23 FEB 2025](/mahakumbh-descent-from-ancient-wisdom-to-showbiz-spectacle/)[15 ![](/content/images/2025/02/The-relentless-pursuit-of-happy.png?w=200) Happiness :The Brutal Hollow Pursuit2 MIN24 FEB 2025](/happiness-the-brutal-hollow-pursuit/)[16 ![](/content/images/2025/03/The-Dilemma-of-Forgiveness_-A-Personal-Perspective.png?w=200) Forget, Never Forgive: How Forgiveness Sets You Up for Failure5 MIN03 MAR 2025](/forget-never-forgive-how-forgiveness-sets-you-up-for-failure/)[17 ![](/content/images/2025/04/Numerology-and-Emotional-Patterns.png?w=200) Numerology and Emotional Predispositions: An Advanced Analysis4 MIN13 APR 2025](/numerology-and-emotional-predispositions-an-advanced-analysis/)[18 ![](/content/images/2025/08/Finding-Your-Perfect-Match.png?w=200) Finding Your Perfect Match: The Role of Numerology in Choosing a Partner2 MIN26 AUG 2025](/finding-your-perfect-match-the-role-of-numerology-in-choosing-a-partner/)[19 ![](/content/images/2025/09/Sun---Married-Life.png?w=200) The Sun’s Influence on Your Partner: What Each House Reveals3 MIN11 SEP 2025](/the-suns-influence-on-your-partner-what-each-house-reveals/)[20 ![](/content/images/2025/09/Patnersandplanets.png?w=200) How Planets Shape Your Relationships and Partners2 MIN12 SEP 2025](/how-planets-shape-your-relationships-and-partners/)[21 ![](/content/images/2025/09/thesaturnequation.png?w=200) The Saturn Equation: Navigating the Karmic Waters of Astrology3 MIN29 SEP 2025](/the-saturn-equation-navigating-the-karmic-waters-of-astrology/)[22 ![](/content/images/2025/09/yourlucknumber.png?w=200) Deciphering Your Lucky Number: An Astrological Exploration3 MIN30 SEP 2025](/deciphering-your-lucky-number-an-astrological-exploration/)[23 ![](/content/images/2025/10/patnershipsaccrossdivision.png?w=200) Partnerships Across Destiny: When Astrology, Numerology & Palmistry Agree2 MIN06 OCT 2025](/partnerships-across-destiny-when-astrology-numerology-palmistry-agree/)[24 ![](/content/images/2025/10/Numerology_and_Additions.png?w=200) Addictive Numbers: How Your Birth Vibration Reveals What You Crave Most - (Addiction & Karma – Part 2)3 MIN18 OCT 2025](/addictive-numbers-how-your-birth-vibration-reveals-what-you-crave-most-addiction-karma-part-2/)[25 ![](/content/images/2025/12/Buiness_in_kp_astrology.png?w=200) Soft Drink, Beverage & Ride-Share Businesses Explained Through Houses and Planets4 MIN21 DEC 2025](/soft-drink-beverage-ride-share-businesses-explained-through-houses-and-planets/)
+
+READ ALONGSIDE
+
+SMALLEST COLLECTIONS
+
+15 of the 43 collections hold fewer than ten entries. These are the ones nothing else on the site will surface.
+
+[About Us 1 ENTRY](/tag/about-us/)[Mercury 1 ENTRY](/tag/mercury/)[Saturn 1 ENTRY](/tag/saturn/)
