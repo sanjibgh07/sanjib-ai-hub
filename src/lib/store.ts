@@ -97,7 +97,22 @@ export type Db = {
   sessions: Session[];
 };
 
-const DIR = join(process.cwd(), "data", "store");
+/**
+ * On Vercel / AWS Lambda the deployment filesystem is read-only except /tmp.
+ * Locally we keep the original data/store path so the project stays offline-first.
+ */
+function resolveStoreDir(): string {
+  const isServerless =
+    Boolean(process.env.VERCEL) ||
+    Boolean(process.env.AWS_LAMBDA_FUNCTION_NAME) ||
+    Boolean(process.env.VERCEL_ENV);
+  if (isServerless) {
+    return join("/tmp", "vedic-samay-store");
+  }
+  return join(process.cwd(), "data", "store");
+}
+
+const DIR = resolveStoreDir();
 const FILE = join(DIR, "db.json");
 
 const emptyDb: Db = { users: [], profiles: [], charts: [], history: [], ledger: [], notes: [], sessions: [] };
@@ -128,7 +143,14 @@ function seed(db: Db): Db {
   };
   db.users.push(user);
   db.profiles.push(profile);
-  db.ledger.push({ id: crypto.randomUUID(), userId: user.id, type: "grant", units: 100000, reason: "Unlimited practice credits", createdAt: new Date().toISOString() });
+  db.ledger.push({
+    id: crypto.randomUUID(),
+    userId: user.id,
+    type: "grant",
+    units: 100000,
+    reason: "Unlimited practice credits",
+    createdAt: new Date().toISOString(),
+  });
   return db;
 }
 
